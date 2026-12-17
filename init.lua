@@ -1,5 +1,6 @@
 vim.g.mapleader = " "
 
+require("addons")
 require("options")
 require("lsp")
 require("colorscheme")

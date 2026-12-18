@@ -38,11 +38,11 @@ map("n", "<leader>fh", function()
 end, { desc = "Find help" })
 
 -- Resume previous picker
-map("n", "<leader>fr", function()
-	MiniPick.builtin.resume()
-end, { desc = "Resume picker" })
+--map("n", "<leader>fr", function()
+--	MiniPick.builtin.resume()
+--end, { desc = "Resume picker" })
 
 -- Find commands
-map("n", "<leader>fc", function()
-	MiniPick.pickers.commands()
-end, { desc = "Find commands" })
+--map("n", "<leader>fc", function()
+--	MiniPick.pickers.commands()
+--end, { desc = "Find commands" })

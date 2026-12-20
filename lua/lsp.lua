@@ -1,5 +1,11 @@
 
 -- LSP
+vim.opt.completeopt = { "menu", "menuone", "noselect" }
+
+vim.keymap.set("i", "<C-Space>", function()
+    vim.lsp.completion.get()
+end, { desc = "LSP completion" })
+
 vim.lsp.enable({ "lua_ls", "tsgo", "gopls", "rust_analyzer", "clangd" })
 
 vim.diagnostic.config({
@@ -40,15 +46,12 @@ vim.api.nvim_create_autocmd("LspAttach", {
         map("n", "<leader>d", vim.diagnostic.open_float, opts)
 
         -- Completion
-        if client and client:supports_method("textDocument/completion") then
-            vim.lsp.completion.enable(
-                true,
-                client.id,
-                bufnr,
-                { autotrigger = true }
-            )
-        end
+				if client and client:supports_method("textDocument/completion") then
+						vim.lsp.completion.enable(true, client.id, bufnr, {
+								autotrigger = true,
+						})
+				end
     end,
 })
 
-vim.opt.completeopt = { "menu", "menuone", "noselect" }
+

@@ -3,7 +3,8 @@ vim.pack.add({
 	'https://github.com/nvim-tree/nvim-web-devicons',
 	'https://github.com/nvim-lualine/lualine.nvim',
 	'https://github.com/stevearc/oil.nvim.git',
-	'https://github.com/nvim-mini/mini.pick'
+	'https://github.com/nvim-mini/mini.pick',
+    'https://github.com/neovim/nvim-lspconfig.git',
 })
 
 -- Icons Setup

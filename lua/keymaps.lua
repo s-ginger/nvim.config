@@ -1,48 +1,38 @@
 local map = vim.keymap.set
+local pick = require("mini.pick")
+
 -- Write and quit
-map("n", "<leader>w", ":w<cr>", { silent = true })
-map("n", "<leader>q", ":q<cr>", { silent = true })
+map("n", "<leader>w", "<CMD>w<CR>", { silent = true, desc = "Write file" })
+map("n", "<leader>q", "<CMD>q<CR>", { silent = true, desc = "Quit" })
 
 -- Redo
-map("n", "U", "<c-r>", { silent = true })
+map("n", "U", "<C-r>", { silent = true, desc = "Redo" })
 
 -- Swap between split buffers
-map("n", "<C-h>", ":wincmd h<CR>", { silent = true, desc = "Move to left split" })
-map("n", "<C-j>", ":wincmd j<CR>", { silent = true, desc = "Move to below split" })
-map("n", "<C-k>", ":wincmd k<CR>", { silent = true, desc = "Move to above split" })
-map("n", "<C-l>", ":wincmd l<CR>", { silent = true, desc = "Move to right split" })
+map("n", "<C-h>", "<C-w>h", { silent = true, desc = "Move to left split" })
+map("n", "<C-j>", "<C-w>j", { silent = true, desc = "Move to below split" })
+map("n", "<C-k>", "<C-w>k", { silent = true, desc = "Move to above split" })
+map("n", "<C-l>", "<C-w>l", { silent = true, desc = "Move to right split" })
 
 map("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
-
-map("n", "<space>-", require("oil").toggle_float)
-
+map("n", "<leader>-", require("oil").toggle_float, { desc = "Toggle Oil float" })
 
 -- Find files
 map("n", "<leader>ff", function()
-	MiniPick.builtin.files()
+	pick.builtin.files()
 end, { desc = "Find files" })
 
 -- Search text in project
 map("n", "<leader>fg", function()
-	MiniPick.builtin.grep_live()
+	pick.builtin.grep_live()
 end, { desc = "Live grep" })
 
 -- Find open buffers
 map("n", "<leader>fb", function()
-	MiniPick.builtin.buffers()
+	pick.builtin.buffers()
 end, { desc = "Find buffers" })
 
 -- Find help
 map("n", "<leader>fh", function()
-	MiniPick.builtin.help()
+	pick.builtin.help()
 end, { desc = "Find help" })
-
--- Resume previous picker
---map("n", "<leader>fr", function()
---	MiniPick.builtin.resume()
---end, { desc = "Resume picker" })
-
--- Find commands
---map("n", "<leader>fc", function()
---	MiniPick.pickers.commands()
---end, { desc = "Find commands" })

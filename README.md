@@ -1,20 +1,21 @@
-# Zero-Plugin Neovim
+# Neovim config
 
-A minimal, fast Neovim configuration with zero plugins. Built entirely on Neovim 0.11+ native features.
+Minimal Neovim (0.13+) config built on native features with a few plugins managed by `vim.pack`.
 
 ## Features
 
-- **Native LSP** - zero-config language servers via `vim.lsp.enable()`
-- **Fuzzy Find** - `findfunc` with built-in `matchfuzzy()`
-- **Live Grep** - ripgrep integration with quickfix list
-- **File Tree** - `netrw` with clean keymaps
-- **Smart Statusline** - custom statusline with mode, git branch, diagnostics, and filetype
-- **Auto Formatting** - `stylua`/`prettier` on save, with LSP fallback
+- **Native LSP** — `vim.lsp.enable()` with built-in completion and diagnostics
+- **Fuzzy Find & Live Grep** — `mini.pick`
+- **File Manager** — `oil.nvim`
+- **Statusline** — `lualine.nvim`
+- **Icons** — `nvim-web-devicons`
 
-## Preview
-<img width="2285" height="1351" alt="image" src="https://github.com/user-attachments/assets/ae113832-b2b1-441b-8c3a-f6862a38104c" />
+## Keymaps
 
-
-## Video
-
-Built live in this video: [youtu.be/otRvw9neQkg](https://youtu.be/otRvw9neQkg)
+- `<leader>w` / `<leader>q` — write / quit
+- `<leader>ff` find files, `<leader>fg` live grep, `<leader>fb` buffers, `<leader>fh` help
+- `<leader>lf` — format buffer (LSP)
+- `gd`, `gD`, `gr`, `gi`, `K` — LSP navigation
+- `<leader>rn`, `<leader>ca`, `<leader>d` — rename, code action, diagnostic float
+- `[d` / `]d` — previous / next diagnostic
+- `-` / `<leader>-` — open Oil / toggle Oil float

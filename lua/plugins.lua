@@ -1,10 +1,10 @@
 -- Plugins add
 vim.pack.add({
-	'https://github.com/nvim-tree/nvim-web-devicons',
-	'https://github.com/nvim-lualine/lualine.nvim',
-	'https://github.com/stevearc/oil.nvim.git',
-	'https://github.com/nvim-mini/mini.pick',
-    'https://github.com/neovim/nvim-lspconfig.git',
+	"https://github.com/nvim-tree/nvim-web-devicons",
+	"https://github.com/nvim-lualine/lualine.nvim",
+	"https://github.com/stevearc/oil.nvim",
+	"https://github.com/nvim-mini/mini.pick",
+	"https://github.com/neovim/nvim-lspconfig",
 })
 
 -- Icons Setup
@@ -57,7 +57,7 @@ require("oil").setup({
 	}
 })
 
--- Oil Setup
+-- Mini.pick setup
 require("mini.pick").setup({
 	options = {
 		use_cache = true,

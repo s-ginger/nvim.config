@@ -17,6 +17,18 @@ map("n", "<C-l>", "<C-w>l", { silent = true, desc = "Move to right split" })
 map("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
 map("n", "<leader>-", require("oil").toggle_float, { desc = "Toggle Oil float" })
 
+map("n", "<A-j>", ":m .+1<CR>==")
+map("n", "<A-k>", ":m .-2<CR>==")
+
+map("n", "<A-Down>", ":m .+1<CR>==")
+map("n", "<A-Up>", ":m .-2<CR>==")
+
+map("v", "<A-j>", ":m '>+1<CR>gv=gv")
+map("v", "<A-k>", ":m '<-2<CR>==")
+
+map("v", "<A-Down>", ":m '>+1<CR>gv=gv")
+map("v", "<A-Up>", ":m '<-2<CR>==")
+
 -- Find files
 map("n", "<leader>ff", function()
 	pick.builtin.files()

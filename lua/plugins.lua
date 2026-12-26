@@ -5,6 +5,7 @@ vim.pack.add({
 	"https://github.com/stevearc/oil.nvim",
 	"https://github.com/nvim-mini/mini.pick",
 	"https://github.com/neovim/nvim-lspconfig",
+    "https://github.com/RostislavArts/naysayer.nvim.git",
 })
 
 -- Icons Setup

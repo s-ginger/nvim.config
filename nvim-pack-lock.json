@@ -8,6 +8,10 @@
       "rev": "da1e0a2ffc88e25a69261624668f11b48268146b",
       "src": "https://github.com/nvim-mini/mini.pick"
     },
+    "naysayer.nvim": {
+      "rev": "6c641ea0cfc5fbbc0777996320b2304c3811f246",
+      "src": "https://github.com/RostislavArts/naysayer.nvim.git"
+    },
     "nvim-lspconfig": {
       "rev": "d5b6e3db4c17b0146f63a2fc47e2027a754b2cb1",
       "src": "https://github.com/neovim/nvim-lspconfig"
